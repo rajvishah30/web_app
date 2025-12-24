@@ -57,6 +57,7 @@ class _WeatherAppState extends State<WeatherApp> {
                     Text('Humidity: ${_weather!.humidity}'),
                     Text('Sea Level: ${_weather!.seaLevel}'),
                     Text('Ground Level: ${_weather!.groundLevel}'),
+                    
                     const SizedBox(height: 20),
                     ElevatedButton(
                       onPressed: fetchWeather,
